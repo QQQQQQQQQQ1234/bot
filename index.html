@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dr4x0n Security | Rasmiy Platforma</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-blue: #0070f3; /* Professional ko'k */
+            --light-cyan: #00dfd8;
+            --dark-bg: #0a0e14;
+            --card-bg: #161b22;
+            --text-main: #ffffff;
+            --text-dim: #8b949e;
+        }
+
+        body {
+            background-color: var(--dark-bg);
+            color: var(--text-main);
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Navbar */
+        nav {
+            padding: 20px 0;
+            border-bottom: 1px solid #30363d;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'JetBrains Mono', monospace;
+            font-weight: bold;
+            font-size: 1.2rem;
+            color: var(--light-cyan);
+        }
+
+        /* Hero Section */
+        header {
+            text-align: center;
+            padding: 100px 0 60px;
+            background: radial-gradient(circle at top, #1d2d44 0%, #0a0e14 100%);
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            margin: 0;
+            background: linear-gradient(90deg, #fff, var(--light-cyan));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-desc {
+            color: var(--text-dim);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 20px auto;
+        }
+
+        .main-btn {
+            display: inline-block;
+            background: var(--primary-blue);
+            color: white;
+            padding: 14px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+            margin-top: 20px;
+        }
+
+        .main-btn:hover {
+            background: #0056b3;
+            box-shadow: 0 0 20px rgba(0, 112, 243, 0.4);
+        }
+
+        /* Services */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 50px 0;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #30363d;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            border-color: var(--primary-blue);
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: var(--light-cyan);
+            font-size: 1.3rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .badge {
+            font-size: 0.7rem;
+            background: rgba(0, 223, 216, 0.1);
+            color: var(--light-cyan);
+            padding: 4px 10px;
+            border-radius: 20px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            color: var(--text-dim);
+        }
+
+        ul li {
+            margin-bottom: 12px;
+            font-size: 0.95rem;
+        }
+
+        ul li::before {
+            content: "✓";
+            color: var(--primary-blue);
+            margin-right: 10px;
+            font-weight: bold;
+        }
+
+        /* Pricing Box */
+        .pricing {
+            background: #0d1117;
+            border: 1px solid var(--primary-blue);
+            border-radius: 16px;
+            padding: 40px;
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        .price-tag {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #fff;
+            margin: 15px 0;
+        }
+
+        .premium-card {
+            border: 1px solid #f2994a;
+            background: linear-gradient(180deg, #161b22 0%, #1c160d 100%);
+        }
+
+        /* Footer */
+        footer {
+            border-top: 1px solid #30363d;
+            padding: 40px 0;
+            text-align: center;
+            color: var(--text-dim);
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <nav>
+        <div class="logo">DR4X0N SECURITY</div>
+        <div style="font-size: 0.8rem; color: var(--text-dim);">v2.0.4 - STABLE</div>
+    </nav>
+</div>
+
+<header>
+    <div class="container">
+        <h1>Raqamli Xavfsizlik Markazi</h1>
+        <p class="hero-desc">Zamonaviy kiberxavfsizlik tahlili va Sun'iy Intellekt texnologiyalari orqali shaxsiy ma'lumotlaringizni himoya qiling.</p>
+        <a href="https://t.me/dr4x0n_hacker_bot" target="_blank" class="main-btn">Platformaga kirish</a>
+    </div>
+</header>
+
+<div class="container">
+    
+    <div class="grid">
+        <div class="card">
+            <h3>Xavfsizlik Tahlili <span class="badge">5 💎 / so'rov</span></h3>
+            <ul>
+                <li>Havolalarni fishingga tekshirish</li>
+                <li>Ilovalar (APK) xavfsizlik auditi</li>
+                <li>Email sizib chiqishini aniqlash</li>
+                <li>Raqamli identifikatsiya tahlili</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Ilg'or Texnologiya <span class="badge">20 💎 / so'rov</span></h3>
+            <ul>
+                <li>IP va tarmoq geolokatsiyasi</li>
+                <li>SSL va WHOIS sertifikat tahlili</li>
+                <li>Ochiq tarmoq portlari diagnostikasi</li>
+                <li>Tizim zaifliklarini aniqlash</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>AI Maslahatchi <span class="badge">150 💎 / hafta</span></h3>
+            <ul>
+                <li>24/7 Professional AI yordamchi</li>
+                <li>Xavfsizlik bo'yicha ekspert maslahatlari</li>
+                <li>Kod tahlili va xatolarni tuzatish</li>
+                <li>Avtomatlashtirilgan kiber-tahlil</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="card premium-card" style="margin-bottom: 50px;">
+        <h3 style="color: #f2994a;">⭐ Korporativ Premium <span class="badge" style="color:#f2994a; background:rgba(242,153,74,0.1);">250 💎 / oy</span></h3>
+        <p style="color: var(--text-dim);">AI yordamchisidan tashqari barcha xizmatlar (Tahlil va Texnologiya) mutlaqo cheksiz va bepul bo'ladi.</p>
+    </div>
+
+    <div class="pricing">
+        <h2 style="margin: 0; font-size: 1.2rem; color: var(--text-dim); text-transform: uppercase;">Kristal obuna paketi</h2>
+        <div class="price-tag">25,000 UZS <span style="font-size: 1rem; color: var(--text-dim);">/ 50 kristal</span></div>
+        <p style="margin-bottom: 25px;">To'lovlar avtomatlashtirilgan. Xavfsizlik kafolatlangan.</p>
+        <a href="https://t.me/dr4x0n" target="_blank" class="main-btn">Sotib olish</a>
+    </div>
+
+</div>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2026 dr4x0n Security Group. Barcha xizmatlar litsenziyalangan tahlil tizimlari asosida ishlaydi.</p>
+        <p>Bog'lanish: <a href="https://t.me/dr4x0n" target="_blank" style="color: var(--primary-blue); text-decoration: none;">@dr4x0n</a></p>
+    </div>
+</footer>
+
+</body>
+</html>
